@@ -3,12 +3,35 @@
     "slug": "2026-12-01-reapresentacao",
     "date": "2026-12-01",
     "slides": [
-      {"kind": "cover", "title": "Ficamos um tempo quietos por aqui.\n*Mas não paramos de trabalhar.*"},
-      {"kind": "inner", "title": "A Realizz é uma corretora de *Pederneiras*.", "sub": "Atendemos famílias e empresas da região."},
-      {"kind": "inner", "title": "*Seguros*", "sub": "Auto, residencial, vida e empresarial."},
-      {"kind": "inner", "title": "*Consórcio e crédito*", "sub": "Com orientação antes de assinar qualquer coisa."},
-      {"kind": "inner", "title": "Aqui você fala com *gente*, não com robô.", "sub": "E quando precisar acionar o seguro, a gente resolve junto."},
-      {"kind": "cta", "title": "Chame no *WhatsApp*", "sub": "O link está na bio.\nRua Siqueira Campos, 315 – Pederneiras."}
+      {
+        "kind": "cover",
+        "title": "Ficamos um tempo quietos por aqui.\n*Mas não paramos de trabalhar.*"
+      },
+      {
+        "kind": "inner",
+        "title": "A Realizz é uma corretora de *Pederneiras*.",
+        "sub": "Atendemos famílias e empresas da região."
+      },
+      {
+        "kind": "inner",
+        "title": "*Seguros*",
+        "sub": "Auto, residencial, vida e empresarial."
+      },
+      {
+        "kind": "inner",
+        "title": "*Consórcio e crédito*",
+        "sub": "Com orientação antes de assinar qualquer coisa."
+      },
+      {
+        "kind": "inner",
+        "title": "Aqui você fala com *gente*, não com robô.",
+        "sub": "E quando precisar acionar o seguro, a gente resolve junto."
+      },
+      {
+        "kind": "cta",
+        "title": "Chame no *WhatsApp*",
+        "sub": "O link está na bio.\nRua Siqueira Campos, 315 – Pederneiras."
+      }
     ],
     "caption": "Sumimos daqui, mas não do trabalho. 🙂 A Realizz segue na Siqueira Campos cuidando de seguro, consórcio e crédito para quem é de Pederneiras e região.\n\nA partir de agora, toda semana tem conteúdo aqui para você entender melhor o que está contratando.\n\nTem alguma dúvida sobre seguro? Deixa nos comentários que a gente responde.\n\n📲 WhatsApp: link na bio\n📍 Rua Siqueira Campos, 315 – Pederneiras/SP"
   },
@@ -16,13 +39,46 @@
     "slug": "2026-12-03-viagem-seguro-auto",
     "date": "2026-12-03",
     "slides": [
-      {"kind": "cover", "kicker": "Fim de ano na estrada", "title": "Vai viajar?\nConfira *5 coisas* no seu seguro antes de sair."},
-      {"kind": "inner", "num": "1", "title": "*Guincho*", "sub": "Quantos km a sua assistência cobre? Viagem longa pode passar do limite."},
-      {"kind": "inner", "num": "2", "title": "*Carro reserva*", "sub": "Está incluído? Por quantos dias?"},
-      {"kind": "inner", "num": "3", "title": "*Condutores*", "sub": "Quem vai dirigir está de acordo com o perfil declarado na apólice?"},
-      {"kind": "inner", "num": "4", "title": "*Vidros, faróis e retrovisores*", "sub": "Têm cobertura no seu plano?"},
-      {"kind": "inner", "num": "5", "title": "*Vencimento*", "sub": "A apólice vale até a volta da viagem?"},
-      {"kind": "cta", "title": "Na dúvida, *mande a apólice*.", "sub": "A gente confere com você, sem custo.\nWhatsApp no link da bio."}
+      {
+        "kind": "cover",
+        "kicker": "Fim de ano na estrada",
+        "title": "Vai viajar?\nConfira *5 coisas* no seu seguro antes de sair."
+      },
+      {
+        "kind": "inner",
+        "num": "1",
+        "title": "*Guincho*",
+        "sub": "Quantos km a sua assistência cobre? Viagem longa pode passar do limite."
+      },
+      {
+        "kind": "inner",
+        "num": "2",
+        "title": "*Carro reserva*",
+        "sub": "Está incluído? Por quantos dias?"
+      },
+      {
+        "kind": "inner",
+        "num": "3",
+        "title": "*Condutores*",
+        "sub": "Quem vai dirigir está de acordo com o perfil declarado na apólice?"
+      },
+      {
+        "kind": "inner",
+        "num": "4",
+        "title": "*Vidros, faróis e retrovisores*",
+        "sub": "Têm cobertura no seu plano?"
+      },
+      {
+        "kind": "inner",
+        "num": "5",
+        "title": "*Vencimento*",
+        "sub": "A apólice vale até a volta da viagem?"
+      },
+      {
+        "kind": "cta",
+        "title": "Na dúvida, *mande a apólice*.",
+        "sub": "A gente confere com você, sem custo.\nWhatsApp no link da bio."
+      }
     ],
     "caption": "Fim de ano é época de estrada, e é aí que muita gente descobre que o seguro não cobria o que imaginava. Cada apólice tem limites diferentes, então vale conferir antes de sair.\n\nSalva este post e confere o seu. Se quiser, manda a apólice que a gente revisa com você.\n\n📲 WhatsApp: link na bio"
   },
@@ -30,13 +86,44 @@
     "slug": "2026-12-08-casa-vazia-ferias",
     "date": "2026-12-08",
     "slides": [
-      {"kind": "cover", "kicker": "Férias", "title": "Vai viajar e deixar a casa vazia?\nVeja o que o *seguro residencial* pode cobrir."},
-      {"kind": "inner", "num": "1", "title": "*Roubo e furto qualificado*", "sub": "De bens dentro de casa."},
-      {"kind": "inner", "num": "2", "title": "*Incêndio, raio e explosão*"},
-      {"kind": "inner", "num": "3", "title": "*Danos elétricos*", "sub": "Queima de aparelhos por oscilação de energia, comum em temporada de chuva."},
-      {"kind": "inner", "num": "4", "title": "*Assistências*", "sub": "Chaveiro, encanador, eletricista, vidraceiro."},
-      {"kind": "inner", "title": "As coberturas *variam por plano*.", "sub": "O que vale é o que está na sua apólice."},
-      {"kind": "cta", "title": "Quanto custa para a *sua casa*?", "sub": "Peça uma cotação pelo WhatsApp.\nLink na bio."}
+      {
+        "kind": "cover",
+        "kicker": "Férias",
+        "title": "Vai viajar e deixar a casa vazia?\nVeja o que o *seguro residencial* pode cobrir."
+      },
+      {
+        "kind": "inner",
+        "num": "1",
+        "title": "*Roubo e furto qualificado*",
+        "sub": "De bens dentro de casa."
+      },
+      {
+        "kind": "inner",
+        "num": "2",
+        "title": "*Incêndio, raio e explosão*"
+      },
+      {
+        "kind": "inner",
+        "num": "3",
+        "title": "*Danos elétricos*",
+        "sub": "Queima de aparelhos por oscilação de energia, comum em temporada de chuva."
+      },
+      {
+        "kind": "inner",
+        "num": "4",
+        "title": "*Assistências*",
+        "sub": "Chaveiro, encanador, eletricista, vidraceiro."
+      },
+      {
+        "kind": "inner",
+        "title": "As coberturas *variam por plano*.",
+        "sub": "O que vale é o que está na sua apólice."
+      },
+      {
+        "kind": "cta",
+        "title": "Quanto custa para a *sua casa*?",
+        "sub": "Peça uma cotação pelo WhatsApp.\nLink na bio."
+      }
     ],
     "caption": "Seguro residencial é um dos mais esquecidos e costuma custar bem menos do que as pessoas imaginam. Antes de viajar, vale saber se a sua casa está protegida.\n\nMe chama no WhatsApp que eu faço a cotação para o seu imóvel.\n\n📲 WhatsApp: link na bio"
   },
@@ -44,13 +131,93 @@
     "slug": "2026-12-10-decimo-terceiro",
     "date": "2026-12-10",
     "slides": [
-      {"kind": "cover", "kicker": "13º salário", "title": "Caiu o 13º.\nLance no consórcio, *quitar dívida* ou *guardar*?"},
-      {"kind": "inner", "num": "1", "title": "Dívida com *juros altos*?", "sub": "Cartão ou cheque especial: quitar costuma vir primeiro."},
-      {"kind": "inner", "num": "2", "title": "Sem *reserva de emergência*?", "sub": "Guardar uma parte dá tranquilidade."},
-      {"kind": "inner", "num": "3", "title": "Tem um *objetivo claro*?", "sub": "Carro, casa, reforma: com o resto em dia, o lance no consórcio pode antecipar a contemplação."},
-      {"kind": "inner", "title": "Consórcio *não tem juros*.\nTem taxa de administração.", "sub": "Vale entender o custo total antes de entrar."},
-      {"kind": "cta", "title": "Quer *simular* o seu caso?", "sub": "Chame no WhatsApp.\nLink na bio."}
+      {
+        "kind": "cover",
+        "kicker": "13º salário",
+        "title": "Caiu o 13º.\nLance no consórcio, *quitar dívida* ou *guardar*?"
+      },
+      {
+        "kind": "inner",
+        "num": "1",
+        "title": "Dívida com *juros altos*?",
+        "sub": "Cartão ou cheque especial: quitar costuma vir primeiro."
+      },
+      {
+        "kind": "inner",
+        "num": "2",
+        "title": "Sem *reserva de emergência*?",
+        "sub": "Guardar uma parte dá tranquilidade."
+      },
+      {
+        "kind": "inner",
+        "num": "3",
+        "title": "Tem um *objetivo claro*?",
+        "sub": "Carro, casa, reforma: com o resto em dia, o lance no consórcio pode antecipar a contemplação."
+      },
+      {
+        "kind": "inner",
+        "title": "Consórcio *não tem juros*.\nTem taxa de administração.",
+        "sub": "Vale entender o custo total antes de entrar."
+      },
+      {
+        "kind": "cta",
+        "title": "Quer *simular* o seu caso?",
+        "sub": "Chame no WhatsApp.\nLink na bio."
+      }
     ],
     "caption": "Não existe resposta única para o 13º: depende das suas dívidas, da sua reserva e do seu objetivo.\n\nSe o plano é carro ou casa, o consórcio pode ser um caminho, e o lance ajuda a acelerar.\n\nQuer fazer as contas com calma? Chama no WhatsApp.\n\n📲 WhatsApp: link na bio"
+  },
+  {
+    "slug": "2026-12-03-bateu-o-carro",
+    "date": "2026-12-03",
+    "slides": [
+      {
+        "kind": "cover",
+        "kicker": "Guarde este post",
+        "title": "Bateu o carro na estrada?\nO que fazer nos *primeiros 30 minutos*."
+      },
+      {
+        "kind": "inner",
+        "num": "1",
+        "title": "*Segurança primeiro*",
+        "sub": "Pisca-alerta ligado e triângulo a uma distância segura atrás do carro. Fique fora da pista."
+      },
+      {
+        "kind": "inner",
+        "num": "2",
+        "title": "Tem *ferido*?",
+        "sub": "Ligue 192 (SAMU) ou 193 (Bombeiros). Em rodovia, use também o telefone da concessionária. Não mova a vítima."
+      },
+      {
+        "kind": "inner",
+        "num": "3",
+        "title": "*Registre tudo*",
+        "sub": "Fotos dos carros, das placas, dos danos e do local. Anote nome, telefone, CNH, placa e seguradora do outro motorista."
+      },
+      {
+        "kind": "inner",
+        "num": "4",
+        "title": "*Boletim de ocorrência*",
+        "sub": "Com vítima, a polícia vai ao local. Sem vítima, em muitos casos dá para registrar pela internet."
+      },
+      {
+        "kind": "inner",
+        "num": "5",
+        "title": "*Não assuma culpa* nem combine pagamento",
+        "sub": "Antes, fale com a sua seguradora. Um acordo feito na hora pode atrapalhar a indenização."
+      },
+      {
+        "kind": "inner",
+        "num": "6",
+        "title": "Acione a *assistência*",
+        "sub": "Guincho e socorro mecânico pelo telefone do seguro. E avise o seu corretor."
+      },
+      {
+        "kind": "cta",
+        "title": "Cliente Realizz não passa por isso *sozinho*.",
+        "sub": "A gente acompanha o sinistro com você.\nWhatsApp no link da bio."
+      }
+    ],
+    "caption": "Ninguém sai de casa pensando em bater o carro, mas na hora o nervoso faz a gente esquecer o básico. Salva este post e manda para quem vai pegar estrada neste fim de ano.\n\nE se você é cliente Realizz: em caso de sinistro, chama a gente. Acompanhamos o processo do começo ao fim.\n\n📲 WhatsApp: link na bio"
   }
 ]
