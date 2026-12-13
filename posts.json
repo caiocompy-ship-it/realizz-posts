@@ -364,5 +364,55 @@
       }
     ],
     "caption": "Pensa rápido: quantas vezes este ano você precisou chamar chaveiro, eletricista ou encanador?\n\nNo seguro residencial, esses serviços vêm nas assistências 24h. E a casa ainda fica protegida contra incêndio, roubo e raio.\n\nCada plano tem suas regras e limites de uso. Chama no WhatsApp que eu te mostro o que entra e quanto fica para a sua casa.\n\n📲 Link na bio"
+  },
+  {
+    "slug": "2026-12-15-ja-usou-assistencias",
+    "date": "2026-12-15",
+    "slides": [
+      {
+        "kind": "cover",
+        "kicker": "Tem seguro residencial?",
+        "title": "Você já usou as *assistências* do seu seguro?"
+      },
+      {
+        "kind": "inner",
+        "title": "Muita gente paga o ano inteiro e *nunca usa*.",
+        "sub": "As assistências 24h fazem parte do seu seguro. É um direito seu, não um favor."
+      },
+      {
+        "kind": "inner",
+        "num": "1",
+        "title": "*Eletricista*",
+        "sub": "Tomada, disjuntor, chuveiro que queimou."
+      },
+      {
+        "kind": "inner",
+        "num": "2",
+        "title": "*Encanador*",
+        "sub": "Vazamento, cano estourado, entupimento."
+      },
+      {
+        "kind": "inner",
+        "num": "3",
+        "title": "*Chaveiro*",
+        "sub": "Chave perdida ou porta trancada."
+      },
+      {
+        "kind": "inner",
+        "title": "*Como usar*",
+        "sub": "Ligue para a central 24h da sua seguradora. O número está na apólice ou no app dela."
+      },
+      {
+        "kind": "inner",
+        "title": "Atenção ao *seu plano*",
+        "sub": "Cada seguradora tem limite de usos por ano e de valor por serviço. Peças nem sempre estão incluídas."
+      },
+      {
+        "kind": "cta",
+        "title": "Não sabe o que o seu plano cobre? *A gente confere*.",
+        "sub": "Mesmo que o seu seguro não seja com a Realizz.\nWhatsApp no link da bio."
+      }
+    ],
+    "caption": "Pergunta sincera: você tem seguro residencial e já usou alguma assistência?\n\nEletricista, encanador, chaveiro… esses serviços costumam fazer parte do seguro, e muita gente passa o ano inteiro sem saber que pode chamar.\n\nSe você não sabe o que o seu plano cobre, manda a apólice no WhatsApp que a gente confere com você, mesmo que o seu seguro não seja com a Realizz.\n\nE se ainda não tem seguro residencial, chama também que eu faço a cotação.\n\n📲 Link na bio"
   }
 ]
